@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研阶段汇报"
+  short_description: "按研究问题整合跨会话证据，逐节复盘并准备导师或组会汇报材料"
+  default_prompt: "使用 $research-report 汇报近期科研进展，先保存报告再逐节讲解。"
